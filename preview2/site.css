@@ -274,6 +274,9 @@ nav a[aria-current="page"]{text-decoration:underline;text-decoration-thickness:2
 .faq summary::before{content:"";flex:0 0 8px;width:8px;height:8px;border-right:2px solid var(--c);border-bottom:2px solid var(--c);transform:rotate(-45deg);translate:0 -1px}
 .faq details[open] summary::before{transform:rotate(45deg);translate:0 -3px}
 .faq details p{padding:0 0 18px 20px}
+.faq details p+ul{margin:-8px 0 14px 20px;padding-left:1.1em;list-style:disc}
+.faq details li{padding:2px 0}
+.faq details p+p{margin-top:-6px}
 .prog{background:var(--tint);border-top:4px solid var(--c);border-radius:0 0 5px 5px;padding:22px 24px 24px}
 .prog+.prog{margin-top:20px}
 .prog h3{font-family:var(--serif);font-weight:400;font-size:1.7rem;letter-spacing:-.04em;line-height:1.2;color:var(--c);margin-bottom:8px}
